@@ -1,0 +1,5 @@
+*.class
+out/
+server.log
+tunnel_url.txt
+cloudflared.exe
